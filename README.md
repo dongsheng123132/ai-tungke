@@ -2,6 +2,8 @@
 
 作者 / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen)· [hequbing.com](https://www.hequbing.com)
 
+本项目的官网卡片：[TUNGKE 探客](https://www.hequbing.com/#p-ai-tungke)
+
 网站：[tungke.com](https://www.tungke.com) · 本仓是它的 Web 前端（Vite + React + TypeScript）。
 
 ## 给谁用
@@ -101,3 +103,12 @@ pnpm preview  # 预览地址：http://localhost:5174/
 - 环境变量：如需（例如 Supabase），在 `Settings -> Environment Variables` 中配置。
 - 路由（SPA）：已提供 `vercel.json`，将所有路由重写到 `/index.html`。
 - 部署触发：每次推送到 `main` 会自动创建新的 Deployment；也可在 Vercel 上手动触发。
+
+<!-- xlink:related -->
+
+## 相关项目
+
+- [模型公社 · Model Commons](https://github.com/dongsheng123132/model-commons): 证据优先的模型供给侧登记册：每条免费/试用/本地/低价供给都要求一手链接与复查期限，过期就标 stale，矛盾就进隔离区而不是删掉。
+- [AI 优化大师](https://github.com/dongsheng123132/ai-optimize-master): 审计同时安装的多个 AI 工具的技能目录：同名重复、断链引用、过期配置。只读扫描、改动可回滚。
+
+全部项目见[官网项目索引](https://www.hequbing.com/#p-ai-tungke)。
