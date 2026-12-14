@@ -2,12 +2,17 @@
 
 作者 / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen)· [hequbing.com](https://www.hequbing.com)
 
-网站链接
-    URL:https://www.tungke.com
+网站：[tungke.com](https://www.tungke.com) · 本仓是它的 Web 前端（Vite + React + TypeScript）。
 
-## 介绍
+## 给谁用
 
-探客（TUNGKE）是基于双地图引擎（Google+高德）的外贸智能获客平台，通过遍历式地点检索、AI联网搜索和行业数据综合评估，帮助外贸企业高效、精准地发现与评估客户。
+做外贸 B2B 的人：手上有一个品类，想知道目标国家里谁可能是买家，但不想靠买名录。
+
+## 解决什么
+
+链路是三段：**双地图（Google + 高德）遍历式地点检索** → **AI 联网搜索**补工商与业务信息 → **多维度标签 + 0–100 客户价值评分**排序。产品页上的四项能力是：智能标签（地理/行业/规模/经营状态）、价值评分、成交概率预测、多维数据整合。
+
+> 本仓库只含前端（Vite + React + TypeScript）。后端服务与数据管道不在这里。
 
 ## 目录结构
 
